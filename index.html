@@ -100,6 +100,16 @@ h1,h2,h3{font-family:var(--display);font-weight:400;line-height:.95;letter-spaci
 @media(max-width:420px){.coverwrap{--w:210px;--d:24px}}
 .hero{overflow-x:clip}
 
+/* story */
+.story{background:#fff;color:var(--ink)}
+.story .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:start}
+.story h2{font-size:clamp(2.8rem,6.4vw,5.2rem)}
+.story h2 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--ink)}
+.story .lead{font-size:1.25rem;font-weight:500;margin:0 0 18px;color:var(--ink)}
+.story p{margin:0 0 16px;color:var(--muted)}
+.story .last{color:var(--ink);font-weight:600}
+@media(max-width:860px){.story .in{grid-template-columns:1fr}}
+
 /* ticker */
 .ticker{background:var(--chalk-2);color:var(--ink);overflow:hidden;border-block:3px solid var(--ink)}
 .ticker-track{display:flex;width:max-content;animation:tick 38s linear infinite}
@@ -295,6 +305,22 @@ footer small{display:block;color:rgba(255,255,255,.6);font-size:.9rem;margin-top
         <li><b>Chapter</b>It&rsquo;s Like Living in Alaska in the Winter</li>
         <li><b>Chapter</b>The Making of Me</li>
       </ol>
+    </div>
+  </section>
+
+  <section class="story band" id="story">
+    <div class="in">
+      <div>
+        <p class="eyebrow" style="color:var(--sole)">About the book</p>
+        <h2>An exclusive look at the business of sports. <em>Told from inside.</em></h2>
+      </div>
+      <div>
+        <p class="lead">No Stilettos on the Field is an exclusive look at the business of professional sports, told by a woman who earned her place through grit, resilience, and relentless hard work.</p>
+        <p>Drawing on her experience as an athlete turned CEO, Brittany Gilman pulls back the curtain on an industry defined by power, politics, ego, and pressure, revealing the realities rarely discussed and never taught.</p>
+        <p>With two decades inside elite sports, Gilman blends lived experience with hard-won insight. It&rsquo;s not just a story; it&rsquo;s a playbook. One that explores the athlete mentality, the roles and relationships that shape careers behind the scenes, and how the rise of social media permanently changed leverage, access, and influence.</p>
+        <p>Part memoir, part strategic guide, this honest, gripping book offers clear insight into how the sports business actually works and how to navigate it with intelligence and intention.</p>
+        <p class="last">Written for athletes, professionals, and anyone drawn to one of the world&rsquo;s most competitive industries, No Stilettos on the Field offers clarity, perspective, and guidance for anyone determined to start and stay in the game by winning on their own terms.</p>
+      </div>
     </div>
   </section>
 
